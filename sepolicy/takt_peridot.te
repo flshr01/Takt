@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+# Match the system UID and device labels in the peridot tree.
+allow system_app { sysfs_thermal vendor_sysfs_kgsl }:dir search;
+allow system_app { sysfs_thermal vendor_sysfs_touch vendor_sysfs_kgsl }:file { getattr open read };
+
+# Observe board_sensor_temp. Only the scenario and touch controls need writes.
+allow system_app sysfs_thermal:file watch;
+allow system_app { sysfs_thermal vendor_sysfs_touch }:file write;

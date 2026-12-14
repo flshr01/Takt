@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+     Modified for Takt, 2026.
+-->
+<resources>
+    <color name="ic_launcher_background">#284AC3</color>
+    <color name="ic_launcher_highlight">#436BFA</color>
+</resources>

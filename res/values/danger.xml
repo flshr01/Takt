@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="danger">Danger</string>
+    <string name="danger_caption">Pauses at 51 °C. Can resume at 48 °C or below.</string>
+    <string name="danger_title">Enable Performance+?</string>
+    <string name="danger_phone">Danger applies to apps using the phone profile, even after restart.</string>
+    <string name="danger_app">Danger applies to %1$s, even after restart.</string>
+    <string name="danger_warning" formatted="false">The phone may overheat and drain faster. Danger pauses at 51 °C and can resume at 48 °C. Xiaomi sensor readings can lag.\n\nRequires at least 30% battery, no charger and Battery Saver off.</string>
+    <string name="danger_enable">Enable Danger</string>
+    <string name="danger_start">Enable</string>
+    <string name="danger_stop">Pause Danger</string>
+    <string name="danger_status">Danger status</string>
+    <string name="danger_ready">Active</string>
+    <string name="danger_wait">Waiting for sensor data</string>
+    <string name="danger_cooling">Cooling to 48 °C</string>
+    <string name="danger_power">Requires battery power</string>
+    <string name="danger_pause">Paused until you switch apps</string>
+    <string name="danger_unavailable">Unavailable</string>
+    <string name="danger_reset_failed">Could not turn off Danger. Stop playing and restart your phone.</string>
+    <string name="danger_sensor">Xiaomi sensor temperature</string>
+    <string name="last_plus_state">Last Danger status · %1$s</string>
+    <string name="danger_focus">Active app not confirmed</string>
+    <string name="danger_saver">Battery Saver is on</string>
+    <string name="danger_battery" formatted="false">Battery below 30%</string>
+    <string name="danger_health">Check battery health</string>
+    <string name="danger_thermal">System thermal limit active</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<vector xmlns:aapt="http://schemas.android.com/aapt"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="30"
+    android:viewportHeight="30">
+    <path android:pathData="M9,0H21Q30,0 30,9V21Q30,30 21,30H9Q0,30 0,21V9Q0,0 9,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="4" android:startY="0" android:endX="23" android:endY="29"
+                android:startColor="#46E9CA" android:endColor="#037975"/>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#2AFFFFFF"
+        android:pathData="M0.6,12V9Q0.6,0.6 9,0.6H21Q27,0.6 28.7,5C22,4 13,9 0.6,12Z"/>
+    <path android:strokeColor="#59FFFFFF" android:strokeWidth="0.8"
+        android:pathData="M9,0.5H21Q29.5,0.5 29.5,9V21Q29.5,29.5 21,29.5H9Q0.5,29.5 0.5,21V9Q0.5,0.5 9,0.5Z"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M11,8H19Q22,8 22,11V19Q22,22 19,22H11Q8,22 8,19V11Q8,8 11,8Z
+            M12,5V8 M18,5V8 M12,22V25 M18,22V25 M5,12H8 M5,18H8 M22,12H25 M22,18H25
+            M12,16V17 M15,14V17 M18,12V17" />
+</vector>

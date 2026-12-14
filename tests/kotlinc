@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+set -euo pipefail
+
+paths=$(python3 "$(dirname "${BASH_SOURCE[0]}")/kotlin.py")
+mapfile -t tools <<< "$paths"
+export PATH="${tools[0]}/bin:$PATH"
+android=${tools[1]}
+classpath=${tools[2]}
+stdlib=${classpath%%:*}
+
+kotlinc() {
+    java -XX:-UsePerfData -Xmx1g "-Djava.io.tmpdir=${TMPDIR:-/tmp}" \
+        -cp "$classpath" org.jetbrains.kotlin.cli.jvm.K2JVMCompiler \
+        -no-stdlib -no-reflect -jvm-target 17 -cp "$stdlib:$android${EXTRA_CP:+:$EXTRA_CP}" "$@"
+}
+
+run_test() {
+    java -XX:-UsePerfData "-Djava.io.tmpdir=${TMPDIR:-/tmp}" -cp "$1:$stdlib" "com.grewal.notgamemode.$2"
+}
+
+if [[ ${BASH_SOURCE[0]} == "$0" ]]; then
+    kotlinc "$@"
+fi

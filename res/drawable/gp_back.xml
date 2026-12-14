@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="28dp"
+    android:height="28dp" android:viewportWidth="30" android:viewportHeight="30"
+    android:autoMirrored="true">
+    <group android:translateX="3" android:translateY="3">
+        <path android:pathData="M15 5l-7 7 7 7" android:strokeColor="@color/ink"
+            android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeWidth="2.2" />
+    </group>
+</vector>

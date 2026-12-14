@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M0,0H108V108H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="18" android:startY="12" android:endX="84" android:endY="96"
+                android:startColor="@color/ic_launcher_highlight"
+                android:centerColor="@color/ic_launcher_background"
+                android:endColor="#112954" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,60C32,35 80,64 108,8V0H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="18" android:startY="19" android:endX="91" android:endY="51"
+                android:startColor="#18D7FBFF" android:endColor="#7BD2FAFF" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,60C32,35 80,64 108,8" android:strokeWidth="0.7"
+        android:strokeColor="#66E6FFFF" />
+    <path android:pathData="M0,108C46,68 83,95 108,36V108Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="46" android:startY="71" android:endX="70" android:endY="97"
+                android:startColor="#7552DFFF" android:endColor="#025DA0FF" />
+        </aapt:attr>
+    </path>
+</vector>

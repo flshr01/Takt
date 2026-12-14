@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="performance">Performance</string>
+    <string name="zen_custom">Custom</string>
+    <string name="zen_plus">Performance+</string>
+    <string name="zen_plus_hint">Raises the minimum GPU speed.</string>
+    <string name="zen_hint">Thermal settings follow the app category.</string>
+    <string name="gpu">Graphics processor</string>
+    <string name="gpu_min">Minimum</string>
+    <string name="gpu_max">Maximum</string>
+    <string name="system_default">System</string>
+    <string name="gpu_freq">%1$s MHz</string>
+    <string name="gpu_unavailable">GPU frequency controls are currently unavailable.</string>
+    <string name="gpu_reset">Reset frequencies</string>
+    <string name="gpu_old">Choose frequencies supported by this driver.</string>
+    <string name="gpu_state">Last GPU request</string>
+    <string name="gpu_none">No data</string>
+    <string name="gpu_paused">Paused due to heat or Battery Saver</string>
+    <string name="gpu_pending">Waiting for the driver</string>
+    <string name="gpu_confirmed">Driver limits confirmed</string>
+    <string name="gpu_conflict">Limits did not match. Request released.</string>
+    <string name="gpu_rejected">Request rejected by Qualcomm</string>
+    <string name="gpu_limits">Current GPU limits</string>
+    <string name="kp">KProfile</string>
+    <string name="gpu_floor">GPU minimum</string>
+    <string name="gpu_ceiling">GPU limit</string>
+    <string name="gpu_paused_value">%1$s · Paused</string>
+    <string name="gpu_eco_hint">Only the maximum applies in battery-saving mode.</string>
+    <string name="gpu_lower_question">Set the maximum to %1$s and clear the saved minimum of %2$s?</string>
+    <string name="gpu_apply">Apply</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="mode">Mode</string>
+    <string name="phone_profile">Phone profile</string>
+    <string name="phone_hint">App profiles take priority.</string>
+    <string name="screen_off_eco">Sleep saver</string>
+    <string name="skip_eco_on_power">Only on battery</string>
+    <string name="screen_off_eco_hint">Uses the power-saving KProfile when the screen is off.</string>
+    <string name="inherit">Use phone profile</string>
+    <string name="inherit_hint">Using the phone profile “%1$s”.</string>
+    <string name="phone_auto_hint">Thermal settings adapt to each app. The system manages clock speeds.</string>
+    <string name="reset_phone">Reset phone profile</string>
+    <string name="reset_phone_question">Restore Automatic and clear the phone’s manual settings? App profiles will be kept.</string>
+    <string name="app_reset_question">Use the phone profile for %1$s and clear its custom settings?</string>
+    <string name="phone_boost_hint">A higher GPU minimum can increase heat and battery use.</string>
+    <string name="device_default_label">Phone profile · %1$s</string>
+    <string name="scope_summary">Phone and app profiles, GPU and touch</string>
+    <string name="saving_hint">Battery saving pauses the CPU boost.</string>
+    <string name="by_category">By app type</string>
+    <string name="unpin">Unpin</string>
+    <string name="plus_fallback">GPU controls unavailable. The gaming thermal profile still applies.</string>
+    <string name="gpu_inherit">Use phone limits</string>
+    <string name="gpu_inherited_conflict">The minimum exceeds the maximum. Only the maximum applies.</string>
+    <string name="open_takt">Open Takt</string>
+    <string name="use_base">Use defaults</string>
+    <string name="base_label">Default · %1$s</string>
+    <string name="manual_base">When the phone uses Danger, custom profiles inherit balanced settings.</string>
+    <string name="gpu_base">Use default limits</string>
+</resources>

@@ -1,0 +1,25 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+// Modified for Takt, 2026.
+//
+
+android_app {
+    name: "NotGameTurbo",
+    certificate: "platform",
+    srcs: ["src/**/*.kt"],
+    platform_apis: true,
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    required: ["privapp-permissions-notgameturbo.xml"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-notgameturbo.xml",
+    src: "privapp-permissions-notgameturbo.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

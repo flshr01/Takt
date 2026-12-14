@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="2dp">
+    <shape android:shape="oval">
+        <gradient android:angle="270" android:startColor="#FFFFFF" android:endColor="#EFF7FF" />
+        <stroke android:width="1dp" android:color="#EEFFFFFF"/>
+        <size android:width="26dp" android:height="26dp" />
+    </shape>
+</inset>

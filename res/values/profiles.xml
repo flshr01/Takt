@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <dimen name="picker_icon_size">36dp</dimen>
+    <bool name="light_bars">true</bool>
+    <color name="page">#E9F1FC</color>
+    <color name="card">#F3F8FF</color>
+    <color name="ink">#0B203A</color>
+    <color name="note">#374D68</color>
+    <color name="separator">#2643648A</color>
+    <color name="accent">#0054B6</color>
+    <color name="rail">#6B748CA5</color>
+    <color name="danger">#AB1F38</color>
+    <color name="panel_top">#D3FFFFFF</color>
+    <color name="panel_bottom">#98F2F8FF</color>
+    <color name="panel_glint">#FFFFFFFF</color>
+    <color name="panel_edge">#72FFFFFF</color>
+    <color name="panel_reflect">#EEFFFFFF</color>
+    <color name="panel_shadow">#34546E9E</color>
+    <color name="pill_top">#FAFFFFFF</color>
+    <color name="pill_bottom">#E3D3E9FF</color>
+    <color name="switch_on">#0FA86E</color>
+    <color name="switch_glint">#36D69B</color>
+    <color name="aurora_sky">#A6C0E6FF</color>
+    <color name="aurora_water">#AA7EE5EC</color>
+    <color name="aurora_iris">#899A94FB</color>
+    <color name="aurora_low">#9594D1FD</color>
+    <color name="aurora_crest">#7AFFFFFF</color>
+    <color name="aurora_fade">#1C4C8AE8</color>
+    <color name="wave">#660474C6</color>
+    <color name="wave_end">#30415FE7</color>
+</resources>

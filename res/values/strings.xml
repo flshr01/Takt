@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+     Modified for Takt, 2026.
+-->
+<resources>
+    <string name="app_name" translatable="false">Takt</string>
+    <string name="cancel">Cancel</string>
+    <string name="license">License &amp; credits</string>
+    <string name="credits">Takt\nDeveloped by flshr01.\n\nBased on NotGameTurbo by AdarshGrewal and contributors.\n\nThe LineageOS Project\n2026 Fakhri Adi Saputra\nOriginal NotGameTurbo icon by ByteDance IconPark</string>
+    <string name="qs_thermal_tile_label">Power profile</string>
+    <string name="back">Back</string>
+    <string name="profile">Thermal profile</string>
+    <string name="auto">Automatic</string>
+    <string name="eco">Power saving</string>
+    <string name="normal">Balanced</string>
+    <string name="game">Gaming</string>
+    <string name="video">Video</string>
+    <string name="navigation">Navigation</string>
+    <string name="camera">Camera</string>
+    <string name="thermal_unavailable">Thermal controls are unavailable on this device.</string>
+    <string name="thermal_failed">The system could not apply this profile.</string>
+    <string name="apps">Games &amp; apps</string>
+    <string name="add">Add app</string>
+    <string name="search">Search apps</string>
+    <string name="none">Add an app to set its profile.</string>
+    <string name="empty">No apps found</string>
+    <string name="loading">Loading apps…</string>
+    <string name="reset">Reset profile</string>
+    <string name="reset_yes">Reset</string>
+    <string name="copy">Copy settings from another app</string>
+    <string name="copy_question">Apply the “%2$s” mode and touch settings from %1$s?</string>
+    <string name="copy_yes">Copy</string>
+    <string name="touch">Touch controls</string>
+    <string name="touch_enabled">Game touch mode</string>
+    <string name="touch_badge">%1$s · Game touch</string>
+    <string name="touch_unavailable">Touch controls are unavailable for this panel.</string>
+    <string name="preset">Touch response</string>
+    <string name="manual">Custom</string>
+    <string name="preset_number">Preset %1$d</string>
+    <string name="sensitivity">Sensitivity</string>
+    <string name="release">Lift-off threshold</string>
+    <string name="jitter">Jitter filtering</string>
+    <string name="aim">Aim sensitivity</string>
+    <string name="tap">Tap stability</string>
+    <string name="edge">Edge rejection</string>
+    <string name="tools">Tools</string>
+    <string name="touch_test_title">Touch test</string>
+    <string name="test_profile">Test touch settings</string>
+    <string name="test_hint">Move one finger for 1–2 seconds</string>
+    <string name="test_keep">Keep moving your finger</string>
+    <string name="test_rate">%1$d Hz</string>
+    <string name="test_stats">Android touch events</string>
+    <string name="done">Done</string>
+    <string name="touch_report">Requested rate</string>
+    <string name="diagnostics">Device status</string>
+    <string name="applied">Current thermal profile</string>
+    <string name="battery">Battery temperature</string>
+    <string name="temp">%1$.1f °C</string>
+    <string name="unknown">Unavailable</string>
+    <string name="read_on">On</string>
+    <string name="read_off">Off</string>
+    <string name="refresh">Refresh</string>
+    <string name="other">Other (%1$d)</string>
+    <string name="test_system">System</string>
+    <string name="test_game">Game</string>
+    <string name="test_system_active">System touch settings</string>
+    <string name="test_game_active">Driver accepted the request</string>
+    <string name="test_waiting">Applying touch settings…</string>
+    <string name="test_rejected">Mode not confirmed. Tap again.</string>
+    <string name="test_result">Last reading</string>
+    <string name="test_single">Use one finger at a time</string>
+</resources>
